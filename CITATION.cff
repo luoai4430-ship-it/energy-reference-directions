@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying study and identify the code revision used."
+type: software
+title: "Energy reference directions in crystal graph neural networks"
+authors:
+  - family-names: Zang
+    given-names: Huaijuan
+  - family-names: Peng
+    given-names: Yunfan
+  - family-names: Jin
+    given-names: Jing
+  - family-names: Xu
+    given-names: Jiajia
+repository-code: "https://github.com/luoai4430-ship-it/energy-reference-directions"
+keywords:
+  - energy references
+  - crystal graph neural networks
+  - polymorph screening
+  - reproducibility

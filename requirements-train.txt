@@ -1,0 +1,10 @@
+# Matched training environment, Python 3.10, Linux x86-64.
+# Install the correct PyTorch 2.2.2 wheel for your accelerator first.
+numpy==1.24.3
+scipy==1.15.2
+matplotlib==3.10.9
+torch==2.2.2
+scikit-learn==1.7.2
+jarvis-tools==2024.8.30
+pymatgen==2025.10.7
+spglib==2.7.0

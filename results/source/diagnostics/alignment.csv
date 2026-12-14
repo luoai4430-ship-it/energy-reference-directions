@@ -1,0 +1,5 @@
+dataset,model,score,n_axes,n_seeds,rho,joint_low95,joint_high95
+JARVIS,CrystalEnergy,positive_composition_kernel_alignment,32,5,-0.2760263929618768,-0.6033884074123192,0.15747550229587878
+JARVIS,CGCNN,positive_composition_kernel_alignment,32,5,0.29472140762463345,-0.10412451339713463,0.6021382282762027
+JARVIS,SchNet,positive_composition_kernel_alignment,32,5,-0.2661290322580645,-0.5758743432127714,0.16589894490426227
+MP,CrystalEnergy,positive_composition_kernel_alignment,32,5,-0.3966275659824047,-0.6430714115709758,0.02943651149213043
