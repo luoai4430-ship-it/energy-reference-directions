@@ -1,4 +1,3 @@
-# Replay the 76 main estimates, regenerate figures and audit probe associations.
+# Replay the 76 main estimates and audit probe associations.
 numpy>=1.24,<3
 scipy>=1.10,<2
-matplotlib>=3.7,<4

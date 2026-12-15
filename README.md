@@ -6,14 +6,13 @@ What does changing the elemental energy reference cost when target mean, target 
 
 ## Reproduce the reported results
 
-Use Python 3.10 or later. These commands run on CPU from the repository root. The first two checks need only NumPy. The rank diagnostics and vector plots also use SciPy and Matplotlib.
+Use Python 3.10 or later. These commands run on CPU from the repository root. The numerical replay needs NumPy; the rank diagnostics also use SciPy.
 
 ```bash
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python scripts/replay.py --intervals --out work/recomputed.csv
 python scripts/probes.py
-python scripts/figures.py --out work/figures
 ```
 
 The replay compares **76 estimates and their paired 95% interval endpoints** to unrounded results at absolute tolerance 1e-7. Drop `--intervals` for a faster point-estimate check. `--out` requires a new filename. The rank script separately checks the eight probe and composition-kernel correlations with joint intervals. Do not run Python with `-O` because the audit uses assertions.
@@ -32,7 +31,7 @@ D averages the two signs of each axis before comparing it with the two signs of 
 - [Reproduction guide](docs/reproduction.md) covers preprocessing, individual fits, the complete compact training matrix and auxiliary controls.
 - [Data and provenance](docs/data.md) documents source archives, split definitions, hashes, and storage conventions.
 - [Numerical index](results/statistics.csv) maps 816 records to 50 archived result files. These include additional analyses outside the automated replay.
-- [Figure 1](figures/fig1.pdf) shows the matched target geometry, axis-level errors and update counts. [Figure 2](figures/fig2.pdf) compares projection placements. [Figure 3](figures/fig3.pdf) separates screening outcomes. [Figure S1](figures/figS1.pdf) pairs orthogonal and unconstrained draws.
+- The published figure PDFs are available in [figures/](figures/); numerical results can be reproduced with the commands above.
 - [Input ID lists](data) and [compact evidence](results/compact) support evaluation without the training archives. There are 1,680 fits in this compact subset. The remaining diagnostic experiments are documented separately.
 
 ## Scope
